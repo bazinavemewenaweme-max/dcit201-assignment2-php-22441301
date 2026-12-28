@@ -4,6 +4,7 @@
 - **Name:** Wenaweme Bazinaveme
 - **Student ID:** 22441301
 - **Repository:** https://github.com/bazinavemewenaweme-max/dcit201-assignment2-php-22441301.
+- 
 | Folder | Principle | What it models |
 |---|---|---|
 | `q1-encapsulation` | Encapsulation | Student academic record |
